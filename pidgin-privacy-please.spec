@@ -6,6 +6,11 @@ License:	GPLv2+
 Group:		Networking/Instant messaging
 Url:		https://code.google.com/p/pidgin-privacy-please/
 Source0:	http://pidgin-privacy-please.googlecode.com/files/%{name}-%{version}.tar.gz
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pidgin-devel
 BuildRequires:	intltool
 Requires:	pidgin
